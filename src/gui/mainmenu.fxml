@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="369.0" prefWidth="361.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/8.0.141" fx:controller="gui.MainMenuController">
+   <children>
+      <FlowPane alignment="CENTER" prefHeight="70.0" prefWidth="200.0">
+         <children>
+            <Button fx:id="criarGrelhaButton" mnemonicParsing="false" onAction="#criarGrelha" text="Criar Grelha" />
+         </children>
+      </FlowPane>
+      <FlowPane alignment="CENTER" prefHeight="70.0" prefWidth="200.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#reservarLugares" text="Reservar Lugares" />
+         </children>
+      </FlowPane>
+      <FlowPane alignment="CENTER" prefHeight="70.0" prefWidth="200.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#concluirReserva" text="Concluir Reserva" />
+         </children>
+      </FlowPane>
+      <FlowPane alignment="CENTER" prefHeight="70.0" prefWidth="200.0">
+         <children>
+            <Button fx:id="associarGrelhaButton" mnemonicParsing="false" onAction="#associarGrelha" text="Associar Grelha" />
+         </children>
+      </FlowPane>
+      <FlowPane alignment="CENTER" prefHeight="70.0" prefWidth="200.0">
+         <children>
+            <Button fx:id="desassociarGrelhaButton" mnemonicParsing="false" onAction="#desassociarGrelha" text="Desassociar Grelha" />
+         </children>
+      </FlowPane>
+   </children>
+</VBox>
